@@ -169,30 +169,6 @@
         gap: 12px;
       }
 
-      .theme-btn {
-        width: 34px;
-        height: 34px;
-        border-radius: 50%;
-        background: #ffffff;
-        color: #05263d;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
-        transition:
-          transform 0.2s ease,
-          background 0.2s ease,
-          color 0.2s ease;
-      }
-
-      .theme-btn:hover {
-        transform: scale(1.06);
-      }
-
-      .theme-btn svg {
-        display: block;
-      }
-
       .langbtn {
         padding: 6px 14px;
         border: 1px solid rgba(255, 255, 255, 0.28);
@@ -635,110 +611,7 @@
       .skill-list dd{color:var(--muted);line-height:1.6}
       .skill-list a{color:var(--accent)}
       .skill-list a:hover{text-decoration:underline}
-      body.light .entry h3,body.light .timeline strong,body.light .skill-list dt{color:#05263d}
       @media (max-width:640px){.skill-list>div{grid-template-columns:1fr;gap:4px}}
-
-      /* Light Theme Adaptations */
-      body.light {
-        --bg: #eaf5fa;
-        --bg-alt: #d5ecf5;
-        --text: #05263d;
-        --text-sub: #17425f;
-        --muted: #3a5c72;
-        --line: rgba(5, 38, 61, 0.16);
-        --panel: rgba(255, 255, 255, 0.78);
-        --accent: #087b91;
-        --accent-glow: #0284c7;
-        --shadow: 0 16px 45px rgba(5, 40, 65, 0.1);
-        color: var(--text);
-        background-color: var(--bg);
-      }
-
-      body.light .site-bg {
-        background-image: none;
-        background:
-          radial-gradient(
-            circle at 80% 38%,
-            rgba(90, 198, 220, 0.35),
-            transparent 45%
-          ),
-          linear-gradient(135deg, #d8eef6 0%, #c2e5ef 52%, #eaf4f8 100%);
-      }
-
-      body.light header.scrolled {
-        background: rgba(234, 245, 250, 0.88);
-        border-bottom-color: rgba(5, 38, 61, 0.1);
-      }
-
-      body.light .brand,
-      body.light .hero h1,
-      body.light .role,
-      body.light .section h2,
-      body.light .about-grid h3,
-      body.light .fact strong,
-      body.light .info-card h3,
-      body.light .contact-panel h3 {
-        color: #05263d;
-      }
-
-      body.light .eyebrow {
-        color: #0b4366;
-      }
-
-      body.light .eyebrow-line {
-        background: #0b4366;
-      }
-
-      body.light .navlinks a {
-        color: #17425f;
-      }
-
-      body.light .navlinks a:hover,
-      body.light .navlinks a.active {
-        background: rgba(5, 38, 61, 0.08);
-        border-color: rgba(5, 38, 61, 0.18);
-        color: #05263d;
-      }
-
-      body.light .theme-btn {
-        background: #05263d;
-        color: #ffffff;
-      }
-
-      body.light .langbtn {
-        color: #05263d;
-        border-color: rgba(5, 38, 61, 0.25);
-        background: rgba(5, 38, 61, 0.06);
-      }
-
-      body.light .btn.primary {
-        background: #05263d;
-        color: #ffffff;
-        border-color: #05263d;
-      }
-
-      body.light .btn.primary:hover {
-        background: #0a3a5a;
-      }
-
-      body.light .btn.ghost {
-        background: rgba(255, 255, 255, 0.6);
-        color: #05263d;
-        border-color: #05263d;
-      }
-
-      body.light .btn.ghost:hover {
-        background: rgba(5, 38, 61, 0.08);
-      }
-
-      body.light .fact {
-        background: rgba(5, 38, 61, 0.04);
-      }
-
-      body.light .skill {
-        background: rgba(5, 38, 61, 0.06);
-        color: #05263d;
-      }
 
       /* Responsive Breakpoints */
       @media (max-width: 1080px) {
@@ -785,10 +658,6 @@
           align-items: stretch;
           gap: 8px;
           box-shadow: 0 16px 36px rgba(0, 0, 0, 0.4);
-        }
-
-        body.light .navlinks {
-          background: rgba(234, 245, 250, 0.98);
         }
 
         .navlinks.open {
@@ -903,57 +772,8 @@
           <a href="#kontak" data-id="Kontak" data-en="Contact">Kontak</a>
         </div>
 
-        <!-- Right Tools: Theme, Language, Mobile Toggle -->
+        <!-- Right Tools: Language, Mobile Toggle -->
         <div class="navtools">
-          <!-- Theme Toggle Button -->
-          <button
-            class="theme-btn"
-            id="themeToggle"
-            aria-label="Ganti tema terang/gelap"
-            title="Ganti tema"
-          >
-            <!-- Sun Icon (shown in dark mode) -->
-            <svg
-              id="sunIcon"
-              viewBox="0 0 24 24"
-              width="19"
-              height="19"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <circle cx="12" cy="12" r="4.5" fill="currentColor"></circle>
-              <line x1="12" y1="1.5" x2="12" y2="3.5"></line>
-              <line x1="12" y1="20.5" x2="12" y2="22.5"></line>
-              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line>
-              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line>
-              <line x1="1.5" y1="12" x2="3.5" y2="12"></line>
-              <line x1="20.5" y1="12" x2="22.5" y2="12"></line>
-              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line>
-              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line>
-            </svg>
-            <!-- Moon Icon (shown in light mode) -->
-            <svg
-              id="moonIcon"
-              viewBox="0 0 24 24"
-              width="19"
-              height="19"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2.2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-              style="display: none"
-            >
-              <path
-                d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"
-                fill="currentColor"
-              ></path>
-            </svg>
-          </button>
-
           <!-- Language Toggle Button -->
           <button
             class="langbtn"
@@ -1316,16 +1136,6 @@
           menuBtn.setAttribute("aria-expanded", "false");
           menuBtn.textContent = "☰";
         });
-      });
-
-      // Dark / Light Theme Toggle
-      const themeBtn = document.getElementById("themeToggle");
-      const sunIcon = document.getElementById("sunIcon");
-      const moonIcon = document.getElementById("moonIcon");
-      themeBtn.addEventListener("click", () => {
-        const isLight = document.body.classList.toggle("light");
-        sunIcon.style.display = isLight ? "none" : "block";
-        moonIcon.style.display = isLight ? "block" : "none";
       });
 
       // Language Switcher (Indonesian / English)
